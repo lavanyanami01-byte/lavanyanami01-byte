@@ -22,6 +22,7 @@
 ### Projects
 - Aero Spectrum 360
 - Arduino Edge Detection and Obstacle-Avoiding Robot
+- Automatic Door Opening Systems
 - Completed all Basic Embedded Systems Projects
 
 ### Connect With Me
