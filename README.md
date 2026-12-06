@@ -15,9 +15,14 @@
 - Sensor Interfacing
 - Electronics and Communication
 
+### Experience
+- Embedded Systems intern at Innovation TechTree ( APSCHE Certified Internship )
+- worked as a coordinator in one week Embedded Systems Workshop
+
 ### Projects
 - Aero Spectrum 360
 - Arduino Edge Detection and Obstacle-Avoiding Robot
+- Completed all Basic Embedded Systems Projects
 
 ### Connect With Me
-- LinkedIn: Your LinkedIn Profile URL
+- LinkedIn: www.linkedin.com/in/lavanyanami831586302
