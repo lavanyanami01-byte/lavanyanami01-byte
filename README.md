@@ -1,16 +1,23 @@
-## Hi there 👋
 
-<!--
-**lavanyanami01-byte/lavanyanami01-byte** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Lavanya! 👋
 
-Here are some ideas to get you started:
+### Electronics and Communication Engineering Student
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Interested in Embedded Systems and Electronics.
+- Learning C Programming and Python.
+- Exploring Microcontrollers and Communication Protocols.
+- Building practical hardware-based projects.
+
+### Technical Interests
+- Embedded Systems
+- Arduino and ESP32
+- Microcontrollers
+- Sensor Interfacing
+- Electronics and Communication
+
+### Projects
+- Aero Spectrum 360
+- Arduino Edge Detection and Obstacle-Avoiding Robot
+
+### Connect With Me
+- LinkedIn: Your LinkedIn Profile URL
